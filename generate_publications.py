@@ -114,6 +114,10 @@ def render_links_html(pub):
         code_parts.append(
             f'<a target="_blank" href="{links["huggingface"]}"><img src="asset/images/huggingface-logo.svg" height="15em">&nbsp;HuggingFace Dataset</a>'
         )
+    if links.get("huggingface_demo"):
+        code_parts.append(
+            f'<a target="_blank" href="{links["huggingface_demo"]}"><img src="asset/images/huggingface-logo.svg" height="15em">&nbsp;HuggingFace Demo</a>'
+        )
     if links.get("chatgpt"):
         code_parts.append(
             f'<a target="_blank" href="{links["chatgpt"]}"><img src="asset/images/chatgpt.svg" height="15em">&nbsp;ChatGPT Demo</a>'

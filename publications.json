@@ -128,12 +128,14 @@
       "venue_type": "conference",
       "venue": "SIGGRAPH Asia TCOM",
       "year": 2026,
-      "month": 9,
+      "month": 12,
       "selected": true,
       "highlight": true,
       "links": {
         "project": "https://bumsookim00.com/ConvArt/",
-        "github": "soon"
+        "pdf": "https://doi.org/10.1145/3829339.3847844",
+        "github": "https://github.com/gh-BumsooKim/ConvArt",
+        "huggingface_demo": "https://huggingface.co/spaces/BumsooKim00/ConvArt"
       },
       "tabs": ["artsandgaming", "photos"]
     },

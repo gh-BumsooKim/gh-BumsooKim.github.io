@@ -1,6 +1,18 @@
 {
   "publications": [
     {
+      "id": "modal",
+      "image": "asset/images/modal.gif",
+      "title": "Acoustic Decimation",
+      "authors": [
+        {"name": "Bumsoo Kim", "url": "", "is_me": true}
+      ],
+      "venue_type": "conference",
+      "year": 2026,
+      "month": 12,
+      "tabs": ["sound", "rendering", "3ddata"]
+    },
+    {
       "id": "awesome-re-aging",
       "image": null,
       "title": "Awesome Re-Aging",
@@ -20,15 +32,6 @@
       "year": null,
       "month": null,
       "tabs": ["3ddata"]
-    },
-    {
-      "id": "awesome-physical-audio",
-      "image": null,
-      "title": "Awesome Physical Audio",
-      "status": "ongoing",
-      "year": null,
-      "month": null,
-      "tabs": ["sound"]
     },
     {
       "id": "awesome-3d-generation",
